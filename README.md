@@ -138,5 +138,17 @@ Dentro del shell hay que importar los modelos para trabajar
 
 from apps.aplicacion import Modelo, Modelo1, etc
 
+___________________________________________________________________
+
+# VISTAS TEMPLATE 
+Sintaxis de la views.py 
+
+ref home_view(request como minimo)
+return HhtpResponse
+
+Hacer un archivo urls.py
+path -- import djangourlpath
+
+Generar una lista con las urls 
 
 
